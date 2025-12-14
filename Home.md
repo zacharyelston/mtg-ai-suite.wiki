@@ -4,6 +4,7 @@ Welcome to the MTG AI Suite documentation wiki.
 
 ## Quick Links
 
+- [[Features]] - Feature set by version + issue triage checklist
 - [[Replit Agent Worklist]] - Prioritized tasks organized by architecture layer
 - [[Multi Backend Architecture]] - Mobile frontend + self-hosted backends design
 - [[Release Schedule]] - Phased release plan with vector DB and containers
@@ -13,7 +14,7 @@ Welcome to the MTG AI Suite documentation wiki.
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                              FRONT                                       │
-│                         (client/ directory)                              │
+│                       (frontend/ directory)                              │
 ├─────────────────────────────────────────────────────────────────────────┤
 │                               API                                        │
 │                    (crates/mtg-server/src/api/)                         │
