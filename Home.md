@@ -6,6 +6,7 @@ Welcome to the MTG AI Suite documentation wiki.
 
 - [[Replit Agent Worklist]] - Prioritized tasks organized by architecture layer
 - [[Multi Backend Architecture]] - Mobile frontend + self-hosted backends design
+- [[Release Schedule]] - Phased release plan with vector DB and containers
 
 ## Architecture Overview
 
